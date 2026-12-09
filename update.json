@@ -1,10 +1,10 @@
 {
  "schema": "authentico-maps-update/1.0.0",
- "version": "2.1.1",
- "package": "https://github.com/dov-cyber/authentico-maps-releases/releases/download/v2.1.1/Authentico-Maps-2.1.1.zip",
- "sha256": "1013b82bdb770c6a7ff88b8c5e80f0186dc7c2c43de26f6a7e6dc43e1f8da70e",
- "url": "https://github.com/dov-cyber/authentico-maps-releases/releases/tag/v2.1.1",
- "published_at": "2026-11-17T14:26:04Z",
- "source_commit": "e1a10cedfe79c22fd78c850a7e5b3cc747f87427",
- "release_record": "runtime/RELEASE-2.1.1.json"
+ "version": "2.1.2",
+ "package": "https://github.com/dov-cyber/authentico-maps-releases/releases/download/v2.1.2/Authentico-Maps-2.1.2.zip",
+ "sha256": "cbb8993ed984b9014013a8b86e539697576a77899917a7b27613a8cbd7ea7558",
+ "url": "https://github.com/dov-cyber/authentico-maps-releases/releases/tag/v2.1.2",
+ "published_at": "2026-12-09T12:25:49Z",
+ "source_commit": "882811894b8be9c8c6eb01b2fc08a0b5860fbcb4",
+ "release_record": "runtime/RELEASE-2.1.2.json"
 }
